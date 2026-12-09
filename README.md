@@ -1,3 +1,5 @@
+> **Moved.** This project now lives in [`defense-stack/effigy`](https://github.com/Unskilled0ne/defense-stack/tree/main/effigy) with its full history. This repository is archived.
+
 # effigy
 
 **A purple-team range that detonates ATT&CK techniques and scores whether they're detected — in CI.**
